@@ -10,7 +10,7 @@ A clean, responsive digital clock built with HTML, CSS, and vanilla JavaScript. 
 
 ## Live Demo
 
-- **Live Link:** [View Live Clock](https://your-username.github.io/digital-clock/) *(update with your GitHub Pages, Netlify, or Vercel URL)*
+- **Live Link:** [View Live Clock](https://clock-six-rho.vercel.app/) *(update with your GitHub Pages, Netlify, or Vercel URL)*
 
 ## Features
 
