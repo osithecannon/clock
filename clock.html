@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Clock with Day</title>
+    <link rel="stylesheet" href="clockstyle.css" />
+</head>
+<body>
+    <main class="clock-card" aria-label="Digital clock">
+        <div class="unit">
+            <span class="value" id="day">---</span>
+            <span class="label">Day</span>
+        </div>
+
+        <span class="colon" aria-hidden="true">:</span>
+
+        <div class="unit">
+            <span class="value" id="hours">---</span>
+            <span class="label">Hours</span>
+        </div>
+
+        <span class="colon" aria-hidden="true">:</span>
+
+        <div class="unit">
+            <span class="value" id="minutes">---</span>
+            <span class="label">Minutes</span>
+        </div>
+
+        <span class="colon" aria-hidden="true">:</span>
+
+        <div class="unit">
+            <span class="value" id="seconds">---</span>
+            <span class="label">Seconds</span>
+        </div>
+    </main>
+
+    <script>
+        const DAYS = ["SUN", "MON", "TUE", "WED", "THU", "FRI", "SAT"];
+
+        function padZero(num) {
+            return String(num).padStart(2, "0");
+        }
+
+        function updateClock() {
+            const now = new Date();
+
+            document.getElementById("day").textContent = DAYS[now.getDay()];
+            document.getElementById("hours").textContent = padZero(now.getHours());
+            document.getElementById("minutes").textContent = padZero(now.getMinutes());
+            document.getElementById("seconds").textContent = padZero(now.getSeconds());
+        }
+
+        updateClock();
+        setInterval(updateClock, 1000);
+    </script>
+</body>
+</html>
