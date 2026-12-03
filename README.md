@@ -15,7 +15,7 @@ A clean, responsive digital clock built with HTML, CSS, and vanilla JavaScript. 
 ## Features
 
 - **Real-Time Updates:** Automatically syncs with your device's local system clock and updates every second.
-- **Day of the Week Indicator:** Displays a two-letter abbreviation (`SU`, `MO`, `TU`, `WE`, `TH`, `FR`, `SA`).
+- **Day of the Week Indicator:** Displays a three-letter abbreviation (`SUN`, `MON`, `TUE`, `WED`, `THU`, `FRI`, `SAT`).
 - **24-Hour Format with Leading Zeros:** Formats single-digit hours, minutes, and seconds cleanly (e.g., `08` instead of `8`).
 - **Responsive Design:** Scales smoothly across desktop, tablet, and mobile screens.
 - **Zero Dependencies:** Built entirely with pure HTML, CSS, and JavaScript—no frameworks or external libraries required.
@@ -40,7 +40,7 @@ digital-clock/
 
 - **Background Gradient:** Edit the `background` property on `body` in `style.css` to adjust the angle or colors.
 - **12-Hour Clock Format:** In `index.html`, convert `now.getHours()` using `now.getHours() % 12 || 12` if you prefer 12-hour time instead of 24-hour time.
-- **Day Labels:** Modify the `DAYS` array in `index.html` if you want three-letter abbreviations (e.g., `"SUN"`, `"MON"`, `"TUE"`).
+- **Day Labels:** Modify the `DAYS` array in `index.html` if you want two-letter abbreviations (e.g., `"SU"`, `"MO"`, `"TU"`).
 
 ## Technologies Used
 
